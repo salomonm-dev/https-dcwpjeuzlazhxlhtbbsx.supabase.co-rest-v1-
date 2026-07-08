@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Tarjeta Rosa</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+
+</head>
+
+<body>
+
+<h2>Registro de Atención</h2>
+
+<select id="region"></select>
+
+<br><br>
+
+<select id="municipio"></select>
+
+<br><br>
+
+<select id="nombre"></select>
+
+<br><br>
+
+<label>Actividad</label>
+
+<br>
+
+<select id="actividad">
+
+<option>INSCRIPCIÓN A TARJETA ROSA</option>
+
+<option>APOYO A PERSONA YA INSCRITA EN TARJETA ROSA</option>
+
+<option>APOYO A PERSONA QUE NO ES BENEFICIARIA DE TARJETA ROSA O NO PUEDE SERLO</option>
+
+</select>
+
+<br><br>
+
+<label>Atención</label>
+
+<br>
+
+<select id="atencion">
+
+<option>NO PUDE RECOGER MI TARJETA</option>
+
+<option>NO HE PODIDO COBRAR</option>
+
+<option>TARJETA BLOQUEADA</option>
+
+<option>EXTRAVIE MI TARJETA</option>
+
+<option>NO SE VE REFLEJADO EL MONTO DEL APOYO EN SU CUENTA</option>
+
+<option>LA PERSONA BENEFICIARA YA COBRO SU APOYO NO TIENE PROBLEMAS</option>
+
+<option>NO ES BENEFICIARIO DE TR PERO SE ATENDIERON SUS DUDAS</option>
+
+<option>SE LE ENTREGARA CHEQUE PARA QUE COBRE SU APOYO</option>
+
+<option>OTRO</option>
+
+</select>
+
+<br><br>
+
+<input
+id="folio"
+placeholder="Folio o nombre">
+
+<br><br>
+
+<button onclick="guardar()">
+
+ENVIAR
+
+</button>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
